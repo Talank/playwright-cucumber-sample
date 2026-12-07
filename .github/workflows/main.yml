@@ -5,7 +5,7 @@ name: Automation Test Execution
 
 on:
   push:
-    branches: [ master ]
+    # branches: [ master ]
 
 jobs:
   tests:
@@ -22,7 +22,7 @@ jobs:
     - name: Install dependencies    
       run: npm ci
     - name: Test execution
-      run: npm run test:tags "@validSearch"
+      run: npm run test:tags "@regression"
     - name: Upload test results
       if: always()
       uses: actions/upload-artifact@v3
